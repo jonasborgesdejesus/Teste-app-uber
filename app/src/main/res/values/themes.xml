@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base usado antes do Compose desenhar a tela. -->
+    <style name="Theme.MeuGanho" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/branco</item>
+        <item name="android:statusBarColor">@color/verde</item>
+    </style>
+</resources>
